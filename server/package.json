@@ -7,7 +7,8 @@
     "dev": "nodemon src/server.js",
     "start": "node src/server.js",
     "test": "vitest run",
-    "seed:year": "node seed/generate-year.js"
+    "seed:year": "node seed/generate-year.js",
+    "clean": "node seed/clean.js"
   },
   "keywords": [],
   "author": "",
