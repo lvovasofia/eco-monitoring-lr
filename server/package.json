@@ -9,7 +9,8 @@
     "test": "vitest run",
     "seed:year": "node seed/generate-year.js",
     "clean": "node seed/clean.js",
-    "aggregate": "node seed/aggregate.js"
+    "aggregate": "node seed/aggregate.js",
+    "norms": "node seed/check-norms.js"
   },
   "keywords": [],
   "author": "",

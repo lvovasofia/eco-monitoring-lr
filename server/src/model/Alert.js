@@ -11,7 +11,11 @@ const alertSchema = new Schema(
     value: { type: Number, required: true },
     unit: { type: String, required: true },
 
-    norm_type: { type: String, required: true, enum: ["gdk_mr", "gdk_sd"] },
+    norm_type: {
+      type: String,
+      required: true,
+      enum: ["gdk_mr", "gdk_sd", "limit_827"],
+    },
     norm_value: { type: Number, required: true },
     ratio: { type: Number, required: true },
     source: { type: String, required: true },

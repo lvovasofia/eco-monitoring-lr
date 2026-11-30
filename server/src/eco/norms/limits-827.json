@@ -1,0 +1,97 @@
+{
+  "version": "2019-08-14",
+  "document": "Порядок здійснення державного моніторингу в галузі охорони атмосферного повітря, затверджений постановою КМУ від 14.08.2019 № 827, додаток 2, розділ III «Граничні величини забруднювальних речовин» і розділ IV (цільовий показник для озону)",
+  "url": "https://zakon.rada.gov.ua/laws/show/827-2019-%D0%BF",
+  "items": [
+    {
+      "pollutant": "SO2",
+      "period": "hour",
+      "type": "limit",
+      "value": 350,
+      "unit": "µg/m3",
+      "max_exceedances_per_year": 24,
+      "source": "ПКМУ № 827, дод. 2, розд. III: «350 мкг/куб. метрів не повинна бути перевищена більше ніж 24 рази на календарний рік»",
+      "valid_from": "2019-08-14"
+    },
+    {
+      "pollutant": "SO2",
+      "period": "day",
+      "type": "limit",
+      "value": 125,
+      "unit": "µg/m3",
+      "max_exceedances_per_year": 3,
+      "source": "ПКМУ № 827, дод. 2, розд. III: «125 мкг/куб. метрів не повинна бути перевищена більше ніж три рази на календарний рік»",
+      "valid_from": "2019-08-14"
+    },
+    {
+      "pollutant": "NO2",
+      "period": "hour",
+      "type": "limit",
+      "value": 200,
+      "unit": "µg/m3",
+      "max_exceedances_per_year": 18,
+      "source": "ПКМУ № 827, дод. 2, розд. III: «200 мкг/куб. метрів не повинна бути перевищена більше ніж 18 разів на календарний рік»",
+      "valid_from": "2019-08-14"
+    },
+    {
+      "pollutant": "NO2",
+      "period": "year",
+      "type": "limit",
+      "value": 40,
+      "unit": "µg/m3",
+      "max_exceedances_per_year": null,
+      "source": "ПКМУ № 827, дод. 2, розд. III, календарний рік",
+      "valid_from": "2019-08-14"
+    },
+    {
+      "pollutant": "CO",
+      "period": "max_daily_8h",
+      "type": "limit",
+      "value": 10,
+      "unit": "mg/m3",
+      "max_exceedances_per_year": null,
+      "source": "ПКМУ № 827, дод. 2, розд. III: максимальне денне восьмигодинне середнє значення",
+      "valid_from": "2019-08-14"
+    },
+    {
+      "pollutant": "PM10",
+      "period": "day",
+      "type": "limit",
+      "value": 50,
+      "unit": "µg/m3",
+      "max_exceedances_per_year": 35,
+      "source": "ПКМУ № 827, дод. 2, розд. III: «50 мкг/куб. метрів не повинна бути перевищена більше, ніж 35 разів на календарний рік»",
+      "valid_from": "2019-08-14"
+    },
+    {
+      "pollutant": "PM10",
+      "period": "year",
+      "type": "limit",
+      "value": 40,
+      "unit": "µg/m3",
+      "max_exceedances_per_year": null,
+      "source": "ПКМУ № 827, дод. 2, розд. III, календарний рік",
+      "valid_from": "2019-08-14"
+    },
+    {
+      "pollutant": "PM2.5",
+      "period": "year",
+      "type": "limit",
+      "value": 25,
+      "unit": "µg/m3",
+      "max_exceedances_per_year": null,
+      "source": "ПКМУ № 827, дод. 2, розд. III, календарний рік, стадія перша (стадія друга — 20 мкг/м³)",
+      "valid_from": "2019-08-14"
+    },
+    {
+      "pollutant": "O3",
+      "period": "max_daily_8h",
+      "type": "target",
+      "value": 120,
+      "unit": "µg/m3",
+      "max_exceedances_per_year": 25,
+      "source": "ПКМУ № 827, дод. 2, розд. IV, цільовий показник: «120 мкг/куб. метрів не повинен бути перевищений більше ніж 25 днів на календарний рік» (середнє за три роки)",
+      "valid_from": "2019-08-14"
+    }
+  ]
+}
