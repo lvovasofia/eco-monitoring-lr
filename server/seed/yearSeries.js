@@ -1,4 +1,7 @@
 import { POLLUTANTS, POLLUTANT_CODES } from "../src/eco/pollutants.js";
+import { yearStartUtc, hoursInYear } from "../src/eco/period.js";
+
+export { yearStartUtc, hoursInYear };
 
 function createRandom(seed) {
   let a = seed >>> 0;
@@ -66,15 +69,6 @@ function trafficFactor(hour) {
 
 function ozoneDailyFactor(hour) {
   return 0.6 + 0.8 * Math.exp(-((hour - 15) ** 2) / 12);
-}
-
-export function yearStartUtc(year) {
-  return new Date(Date.UTC(year, 0, 1) - 2 * 3600 * 1000);
-}
-
-export function hoursInYear(year) {
-  const leap = (year % 4 === 0 && year % 100 !== 0) || year % 400 === 0;
-  return (leap ? 366 : 365) * 24;
 }
 
 export function generateYearSeries({ stationId, year, seed = 42 }) {

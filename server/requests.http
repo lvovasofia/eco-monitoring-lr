@@ -1,7 +1,7 @@
 ### 1. Перевірка головної сторінки сервера
 GET http://localhost:3000/
 
-### Створення нового вимірювання (POST)
+### 2. Створення нового вимірювання (POST)
 POST http://localhost:3000/api/air-quality
 Content-Type: application/json
 
@@ -21,14 +21,11 @@ Content-Type: application/json
 ### 3. Отримання всіх вимірювань (GET)
 GET http://localhost:3000/api/air-quality
 
-
 ### 4. Отримання вимірювань із фільтром за містом (GET)
 GET http://localhost:3000/api/air-quality?city=Львів
 
-
 ### 5. Отримання одного вимірювання за ID (GET)
 GET http://localhost:3000/api/air-quality/6ae79d69618a984512e2ae1f
-
 
 ### 6. Оновлення вимірювання (PUT)
 PUT http://localhost:3000/api/air-quality/6ae79d69618a984512e2ae1f
@@ -42,11 +39,49 @@ Content-Type: application/json
   "humidity": 58
 }
 
-
-### . Видалення вимірювання (DELETE)
+### 7. Видалення вимірювання (DELETE)
 DELETE http://localhost:3000/api/air-quality/6ae79d69618a984512e2ae1f
 
-### В8: розрахунок для КП «Носівські теплові мережі»
+
+### ЛР3, частина А: станція 
+
+### 8. Список станцій
+GET http://localhost:3000/api/stations
+
+### 9. Одна станція
+GET http://localhost:3000/api/stations/KYIV-01
+
+### 10. Річні показники (статистика, ІЗА, ПКМУ № 827, розподіл індексу)
+GET http://localhost:3000/api/stations/KYIV-01/annual?year=2025
+
+### 11. Індекс якості повітря (наказ № 590) на момент часу
+GET http://localhost:3000/api/stations/KYIV-01/aqi?time=2025-07-15T12:00:00Z
+
+### 12. Добові середні NO2 за січень
+GET http://localhost:3000/api/stations/KYIV-01/stats?period=day&from=2025-01-01&to=2025-02-01&pollutant=NO2
+
+### 13. Годинні значення за тиждень
+GET http://localhost:3000/api/stations/KYIV-01/stats?period=hour&from=2025-07-14&to=2025-07-21
+
+### 14. Річна статистика
+GET http://localhost:3000/api/stations/KYIV-01/stats?period=year&year=2025
+
+### 15. Перевищення за липень
+GET http://localhost:3000/api/stations/KYIV-01/alerts?from=2025-07-01&to=2025-08-01
+
+### 16. Помилка 422: годинні дані за 2 місяці
+GET http://localhost:3000/api/stations/KYIV-01/stats?period=hour&from=2025-01-01&to=2025-03-01
+
+### 17. Помилка 404: невідома станція
+GET http://localhost:3000/api/stations/LVIV-99/annual?year=2025
+
+
+### ЛР3, частина Б: варіант В8 
+
+### 18. Довідник палив для форми
+GET http://localhost:3000/api/v8/norms
+
+### 19. Розрахунок для КП «Носівські теплові мережі»
 POST http://localhost:3000/api/v8/calculate
 Content-Type: application/json
 
@@ -58,15 +93,13 @@ Content-Type: application/json
   ]
 }
 
-### В8: помилка валідації (422)
+### 20. Помилка 422: від'ємна витрата і невідоме паливо
 POST http://localhost:3000/api/v8/calculate
 Content-Type: application/json
 
 {
   "fuels": [
-    { "fuel": "coal", "amount": -1, "unit": "barrels", "uncertainty": 5 }
+    { "fuel": "natural_gas", "amount": -5, "unit": "thousand_m3" },
+    { "fuel": "uranium", "amount": 1, "unit": "t" }
   ]
 }
-
-### В8: довідник палив
-GET http://localhost:3000/api/v8/norms
