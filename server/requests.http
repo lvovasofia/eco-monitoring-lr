@@ -46,3 +46,27 @@ Content-Type: application/json
 ### . Видалення вимірювання (DELETE)
 DELETE http://localhost:3000/api/air-quality/6ae79d69618a984512e2ae1f
 
+### В8: розрахунок для КП «Носівські теплові мережі»
+POST http://localhost:3000/api/v8/calculate
+Content-Type: application/json
+
+{
+  "enterprise": "КП «Носівські теплові мережі»",
+  "fuels": [
+    { "fuel": "natural_gas", "amount": 9.65, "unit": "thousand_m3", "uncertainty": 0.045 },
+    { "fuel": "solid_biomass", "amount": 26, "unit": "t", "uncertainty": 0.075 }
+  ]
+}
+
+### В8: помилка валідації (422)
+POST http://localhost:3000/api/v8/calculate
+Content-Type: application/json
+
+{
+  "fuels": [
+    { "fuel": "coal", "amount": -1, "unit": "barrels", "uncertainty": 5 }
+  ]
+}
+
+### В8: довідник палив
+GET http://localhost:3000/api/v8/norms
