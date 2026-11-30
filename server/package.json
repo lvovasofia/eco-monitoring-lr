@@ -8,7 +8,8 @@
     "start": "node src/server.js",
     "test": "vitest run",
     "seed:year": "node seed/generate-year.js",
-    "clean": "node seed/clean.js"
+    "clean": "node seed/clean.js",
+    "aggregate": "node seed/aggregate.js"
   },
   "keywords": [],
   "author": "",
