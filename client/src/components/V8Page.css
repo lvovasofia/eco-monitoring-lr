@@ -1,0 +1,199 @@
+
+.v8-page {
+  background: white;
+  border: 1px solid #bae6fd;
+  border-radius: 14px;
+  padding: 28px;
+  margin-top: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.v8-page h2,
+.v8-page h3,
+.v8-page h4 {
+  color: #0284c7;
+}
+
+.v8-page h2 {
+  margin-top: 0;
+}
+
+.v8-description {
+  color: #64748b;
+  margin-bottom: 28px;
+}
+
+.v8-form fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.v8-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+  flex: 1;
+  min-width: 0;
+}
+
+.v8-field label {
+  color: #0369a1;
+  font-weight: 600;
+}
+
+.v8-field input,
+.v8-field select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 16px;
+  border: 1px solid #38bdf8;
+  border-radius: 8px;
+  font-size: 16px;
+  background: white;
+  color: #334155;
+}
+
+.v8-field input:focus,
+.v8-field select:focus {
+  outline: 2px solid #bae6fd;
+  border-color: #0284c7;
+}
+
+.v8-fuel-card {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.v8-fuel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.v8-fuel-header h4 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.v8-fields-row {
+  display: flex;
+  gap: 20px;
+}
+
+.v8-add-button,
+.v8-remove-button,
+.v8-calculate-button {
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.v8-add-button {
+  background: white;
+  border: 1px solid #0284c7;
+  color: #0284c7;
+}
+
+.v8-add-button:hover {
+  background: #e0f2fe;
+}
+
+.v8-remove-button {
+  background: #fee2e2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+}
+
+.v8-remove-button:hover {
+  background: #fecaca;
+}
+
+.v8-page button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.v8-tax-info {
+  background: #e0f2fe;
+  border: 1px solid #7dd3fc;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 25px 0;
+  color: #0369a1;
+}
+
+.v8-tax-info h3 {
+  margin-top: 0;
+}
+
+.v8-calculate-button {
+  width: 100%;
+  background: #0284c7;
+  border: none;
+  color: white;
+  padding: 16px;
+}
+
+.v8-calculate-button:hover {
+  background: #0369a1;
+}
+
+.v8-field-error {
+  color: #dc2626;
+  font-size: 14px;
+}
+
+.v8-loading {
+  text-align: center;
+  padding: 30px;
+  color: #0284c7;
+}
+
+.v8-result {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 25px;
+}
+
+.v8-result pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .v8-page {
+    padding: 16px;
+  }
+
+  .v8-fields-row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .v8-fuel-card {
+    padding: 16px;
+  }
+}
+.app .v8-page {
+  padding: 28px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .app .v8-page {
+    padding: 16px;
+  }
+}

@@ -1,0 +1,98 @@
+
+.aqi-section {
+  margin-top: 25px;
+  padding: 24px;
+  background: white;
+  border: 1px solid #bae6fd;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.aqi-section h3,
+.aqi-section h4 {
+  color: #0284c7;
+}
+
+.aqi-section h3 {
+  margin-top: 0;
+}
+
+.aqi-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.aqi-controls label {
+  font-weight: 600;
+  color: #0284c7;
+}
+
+.aqi-controls input {
+  padding: 10px 14px;
+  border: 1px solid #38bdf8;
+  border-radius: 8px;
+  font-size: 16px;
+  background: white;
+  color: #213547;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.aqi-category {
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  color: #17212b;
+}
+
+.aqi-category h2 {
+  color: inherit;
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+.aqi-category p {
+  margin: 8px 0;
+}
+
+.aqi-complete {
+  color: #15803d;
+  font-weight: 600;
+}
+
+.aqi-incomplete {
+  color: #b45309;
+  font-weight: 600;
+}
+
+.aqi-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.aqi-table th,
+.aqi-table td {
+  padding: 14px;
+  border: 1px solid #dbeafe;
+  text-align: center;
+}
+
+.aqi-table th {
+  background: #38bdf8;
+  color: white;
+}
+
+.aqi-table tbody tr:nth-child(even) {
+  background: #f0f9ff;
+}
+
+.aqi-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 6px;
+  color: #17212b;
+  font-weight: 600;
+}

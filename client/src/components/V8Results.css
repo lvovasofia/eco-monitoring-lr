@@ -1,0 +1,181 @@
+
+.v8-results {
+  margin-top: 30px;
+  border-top: 2px solid #bae6fd;
+  padding-top: 24px;
+}
+
+.v8-results h3 {
+  color: #0284c7;
+  margin-bottom: 20px;
+}
+
+.v8-enterprise-name {
+  color: #334155;
+  font-size: 17px;
+}
+
+.v8-results-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(210px, 1fr)
+  );
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.v8-result-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  background: #e0f2fe;
+  border: 1px solid #7dd3fc;
+  border-radius: 12px;
+  padding: 24px 18px;
+  text-align: center;
+}
+
+.v8-result-card span {
+  color: #0369a1;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.v8-result-card strong {
+  color: #0284c7;
+  font-size: 26px;
+}
+
+.v8-tax-card {
+  background: #dcfce7;
+  border-color: #86efac;
+}
+
+.v8-tax-card span,
+.v8-tax-card strong {
+  color: #166534;
+}
+
+.v8-tax-note {
+  background: #f0fdf4;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 28px;
+}
+
+.v8-table-container {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+  margin: 18px 0;
+}
+
+.v8-results-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.v8-results-table th {
+  background: #0284c7;
+  color: white;
+  padding: 14px 12px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.v8-results-table td {
+  padding: 16px 12px;
+  text-align: center;
+  color: #334155;
+  border-bottom: 1px solid #e0f2fe;
+  font-size: 14px;
+}
+
+.v8-results-table tbody tr:nth-child(even) {
+  background: #f0f9ff;
+}
+
+.v8-biomass-label {
+  display: block;
+  color: #166534;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.v8-results-note {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.v8-passport {
+  background: #f8fafc;
+  border: 1px solid #bae6fd;
+  border-radius: 12px;
+  padding: 26px;
+  margin-top: 30px;
+}
+
+.v8-passport > h3 {
+  font-size: 22px;
+  margin-top: 0;
+}
+
+.v8-passport-section {
+  border-bottom: 1px solid #cbd5e1;
+  padding: 10px 0 20px;
+  margin-bottom: 20px;
+  color: #334155;
+  line-height: 1.7;
+}
+
+.v8-passport-section h4 {
+  color: #0369a1;
+  margin-bottom: 12px;
+  font-size: 17px;
+}
+
+.v8-formula {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: white;
+  border: 1px solid #bae6fd;
+  border-left: 4px solid #0284c7;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.v8-formula code {
+  color: #0369a1;
+  font-size: 14px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.v8-source {
+  color: #64748b;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+}
+
+.v8-norms-version {
+  color: #0369a1;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .v8-results-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .v8-passport {
+    padding: 16px;
+  }
+}

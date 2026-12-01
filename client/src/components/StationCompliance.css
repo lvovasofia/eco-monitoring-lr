@@ -1,0 +1,75 @@
+
+.compliance-section {
+  margin-top: 35px;
+  padding-top: 20px;
+  border-top: 1px solid #bae6fd;
+}
+
+.compliance-section h4 {
+  color: #0284c7;
+  font-size: 18px;
+}
+
+.compliance-summary {
+  background: #e0f2fe;
+  border: 1px solid #7dd3fc;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 20px;
+  color: #0284c7;
+  font-weight: 600;
+}
+
+.compliance-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.compliance-table th,
+.compliance-table td {
+  padding: 12px;
+  border: 1px solid #dbeafe;
+  text-align: center;
+}
+
+.compliance-table th {
+  background: #38bdf8;
+  color: white;
+}
+
+.compliance-table tbody tr:nth-child(even) {
+  background: #f0f9ff;
+}
+
+.compliance-table tbody tr:hover {
+  background: #e0f2fe;
+}
+
+.compliance-badge {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.compliance-ok {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.compliance-fail {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.compliance-unknown {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.compliance-note {
+  font-size: 13px;
+  color: #64748b;
+  margin-top: 15px;
+}

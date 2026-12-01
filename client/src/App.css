@@ -118,3 +118,98 @@
   gap: 12px;
   margin-top: 16px;
 }
+
+/* ---------- Навігація ЛР3 ---------- */
+
+.app-navigation {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0 35px;
+}
+
+.nav-button {
+  padding: 12px 24px;
+  border: 1px solid #0284c7;
+  border-radius: 8px;
+  background: white;
+  color: #0284c7;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.nav-button:hover {
+  background: #e0f2fe;
+}
+
+.nav-button.active {
+  background: #0284c7;
+  color: white;
+  box-shadow: 0 3px 8px rgba(2, 132, 199, 0.2);
+}
+
+.station-page,
+.v8-page {
+  padding: 20px 0;
+}
+
+.station-page h2,
+.v8-page h2 {
+  color: #0284c7;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+  .app-navigation {
+    flex-direction: column;
+  }
+
+  .nav-button {
+    width: 100%;
+  }
+}
+
+/* ---------- Станції моніторингу ---------- */
+
+.station-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.station-controls label {
+  font-weight: 600;
+  color: #0284c7;
+}
+
+.station-controls select {
+  padding: 12px 16px;
+  border: 1px solid #38bdf8;
+  border-radius: 8px;
+  background: white;
+  color: #213547;
+  font-size: 16px;
+  max-width: 100%;
+}
+
+.station-info {
+  background: white;
+  border: 1px solid #bae6fd;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.station-info h3 {
+  color: #0284c7;
+  margin-top: 0;
+}
+
+.station-info p {
+  margin: 10px 0;
+}

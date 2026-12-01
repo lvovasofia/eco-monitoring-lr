@@ -1,0 +1,128 @@
+
+.station-alerts {
+  background: white;
+  border: 1px solid #bae6fd;
+  border-radius: 14px;
+  padding: 28px;
+  margin-top: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.station-alerts h3 {
+  color: #0284c7;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.alerts-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 25px;
+}
+
+.alerts-filters label {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #0284c7;
+  font-weight: 600;
+}
+
+.alerts-filters input {
+  padding: 12px 16px;
+  border: 1px solid #38bdf8;
+  border-radius: 8px;
+  background: white;
+  color: #20364b;
+  font-size: 16px;
+}
+
+.alerts-summary {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  padding: 18px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  font-size: 18px;
+}
+
+.alerts-table-container {
+  width: 100%;
+  max-height: 500px;
+  overflow: auto;
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+}
+
+.alerts-table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.alerts-table th {
+  background: #0284c7;
+  color: white;
+  padding: 14px;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  text-align: center;
+}
+
+.alerts-table td {
+  padding: 14px;
+  border-bottom: 1px solid #e0f2fe;
+  text-align: center;
+  color: #334155;
+}
+
+.alerts-table tbody tr:nth-child(even) {
+  background: #f0f9ff;
+}
+
+.alerts-table tbody tr:hover {
+  background: #e0f2fe;
+}
+
+.alert-ratio {
+  display: inline-block;
+  background: #fee2e2;
+  color: #b91c1c;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.alerts-loading {
+  text-align: center;
+  padding: 30px;
+  color: #0284c7;
+  font-weight: 600;
+}
+
+.alerts-empty {
+  background: #dcfce7;
+  color: #166534;
+  padding: 18px;
+  border-radius: 8px;
+}
+
+.alerts-note {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .station-alerts {
+    padding: 16px;
+  }
+
+  .alerts-filters {
+    flex-direction: column;
+  }
+}
